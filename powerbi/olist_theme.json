@@ -1,0 +1,59 @@
+{
+  "name": "Olist Analyst Theme",
+  "dataColors": ["#13807A", "#C0392B", "#1B2A4A", "#E08A3C", "#4A7FB5", "#7A8B99", "#2E8B57", "#8E44AD"],
+  "background": "#FFFFFF",
+  "foreground": "#1B2A4A",
+  "tableAccent": "#13807A",
+  "textClasses": {
+    "title":    { "fontSize": 13, "fontFace": "Segoe UI Semibold", "color": "#1B2A4A" },
+    "header":   { "fontSize": 11, "fontFace": "Segoe UI Semibold", "color": "#1B2A4A" },
+    "label":    { "fontSize": 10, "fontFace": "Segoe UI",          "color": "#6B7280" },
+    "callout":  { "fontSize": 30, "fontFace": "Segoe UI",          "color": "#1B2A4A" }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background":  [{ "show": true, "color": { "solid": { "color": "#FFFFFF" } }, "transparency": 0 }],
+        "border":      [{ "show": true, "color": { "solid": { "color": "#E3E6EA" } }, "radius": 8 }],
+        "dropShadow":  [{ "show": true, "preset": "Outer" }],
+        "title":       [{ "show": true, "fontColor": { "solid": { "color": "#1B2A4A" } },
+                          "fontSize": 13, "bold": true, "alignment": "left", "titleWrap": true }],
+        "visualHeader":[{ "show": false }]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [{ "color": { "solid": { "color": "#F4F5F7" } }, "transparency": 0 }],
+        "outspace":   [{ "color": { "solid": { "color": "#E8EAEE" } }, "transparency": 0 }]
+      }
+    },
+    "clusteredColumnChart": {
+      "*": {
+        "labels":       [{ "show": true, "color": { "solid": { "color": "#1B2A4A" } },
+                           "fontSize": 12, "bold": true, "labelDisplayUnits": 0 }],
+        "categoryAxis": [{ "show": true, "showAxisTitle": false, "gridlineShow": false,
+                           "fontSize": 11, "labelColor": { "solid": { "color": "#4B5563" } } }],
+        "valueAxis":    [{ "show": true, "showAxisTitle": false,
+                           "gridlineColor": { "solid": { "color": "#EDEFF2" } },
+                           "fontSize": 10, "labelColor": { "solid": { "color": "#9AA2AE" } } }]
+      }
+    },
+    "lineChart": {
+      "*": {
+        "labels":       [{ "show": false }],
+        "lineStyles":   [{ "strokeWidth": 3, "showMarker": false }],
+        "categoryAxis": [{ "show": true, "showAxisTitle": false, "gridlineShow": false,
+                           "fontSize": 10, "labelColor": { "solid": { "color": "#4B5563" } } }],
+        "valueAxis":    [{ "show": true, "showAxisTitle": false,
+                           "gridlineColor": { "solid": { "color": "#EDEFF2" } },
+                           "fontSize": 10, "labelColor": { "solid": { "color": "#9AA2AE" } } }]
+      }
+    },
+    "cardVisual": {
+      "*": {
+        "background": [{ "show": true, "color": { "solid": { "color": "#FFFFFF" } }, "transparency": 0 }],
+        "border":     [{ "show": true, "color": { "solid": { "color": "#E3E6EA" } }, "radius": 8 }]
+      }
+    }
+  }
+}

@@ -50,6 +50,14 @@ behind the model are the parts worth reading.
 Doing the aggregation in SQL views keeps the Power BI model simple, which also
 means fewer moving parts to explain.
 
+## The dashboard
+
+![Olist dashboard overview](screenshots/01-dashboard-overview.png)
+
+The two findings that matter, side by side:
+
+![Delivery performance against reviews and repeat rate](screenshots/02-delivery-and-retention.png)
+
 ## Findings
 
 **1. Almost nobody comes back.**

@@ -36,12 +36,16 @@ I am not affiliated with Olist.
    with 6 DAX measures and a one-page dashboard.
 
 ```
-import_olist.py              load CSVs -> PostgreSQL
-olist_rpt_views.sql          reporting views for Power BI
-olist_queries_postgres.sql   15 analysis queries
-Olist_Analysis.pbix          Power BI report
-/screenshots                 dashboard images
+python/import_olist.py            load CSVs -> PostgreSQL
+sql/olist_rpt_views.sql           8 reporting views for Power BI
+sql/olist_queries_postgres.sql    15 analysis queries
+powerbi/olist_theme.json          reusable report theme
+screenshots/                      dashboard images
 ```
+
+The `.pbix` itself is not committed. It is 22 MB, it is a binary that diffs
+badly, and nobody reviewing this will open it. The screenshots and the SQL
+behind the model are the parts worth reading.
 
 Doing the aggregation in SQL views keeps the Power BI model simple, which also
 means fewer moving parts to explain.
